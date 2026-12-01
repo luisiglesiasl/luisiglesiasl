@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 245" width="1200" height="245">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071222"/>
+      <stop offset="58%" stop-color="#0f2342"/>
+      <stop offset="100%" stop-color="#173869"/>
+    </linearGradient>
+    <linearGradient id="pacc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <pattern id="pgrid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="rgba(148,163,184,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="245" rx="14" fill="url(#pbg)"/>
+  <rect width="1200" height="245" rx="14" fill="url(#pgrid)"/>
+  <rect x="0" y="0" width="1200" height="5" rx="2" fill="url(#pacc)"/>
+
+  <!-- Eyebrow -->
+  <rect x="48" y="30" width="446" height="24" rx="5" fill="rgba(59,130,246,0.16)" stroke="rgba(147,197,253,0.4)" stroke-width="1"/>
+  <text x="62" y="46" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#93c5fd">SAN FRANCISCO, CA · NEW YORK, NY · FINTECH, AI &amp; STRATOPS</text>
+
+  <!-- Name -->
+  <text x="48" y="100" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.8">Luis Iglesias</text>
+  <text x="48" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#93c5fd">Strategy, Operations &amp; Data Analytics Consultant · FinTech &amp; AI Product Builder</text>
+  <text x="48" y="157" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#cbd5e1">Bridging quantitative engineering (M.Eng. IIT · M.S. UPM · FE Passed · CFA L1 Candidate) with production Python/AI/SQL systems &amp; P&amp;L strategy.</text>
+
+  <!-- Bottom pills -->
+  <g transform="translate(48, 182)">
+    <rect x="0" y="0" width="215" height="32" rx="6" fill="rgba(16,185,129,0.16)" stroke="rgba(16,185,129,0.45)"/>
+    <text x="107" y="20" text-anchor="middle" font-family="Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#6ee7b7">ShieldOrder · 99.64% Vol Retained</text>
+
+    <rect x="229" y="0" width="225" height="32" rx="6" fill="rgba(255,255,255,0.07)" stroke="rgba(148,163,184,0.28)"/>
+    <text x="341" y="20" text-anchor="middle" font-family="Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#e2e8f0">Banking AI &amp; Lineage · $187B+ Scope</text>
+
+    <rect x="468" y="0" width="215" height="32" rx="6" fill="rgba(255,255,255,0.07)" stroke="rgba(148,163,184,0.28)"/>
+    <text x="575" y="20" text-anchor="middle" font-family="Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#e2e8f0">Ex-Accenture · +$12.4M Profit Lift</text>
+
+    <rect x="697" y="0" width="210" height="32" rx="6" fill="rgba(255,255,255,0.07)" stroke="rgba(148,163,184,0.28)"/>
+    <text x="802" y="20" text-anchor="middle" font-family="Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#e2e8f0">Databricks · Python · FastAPI · LLMs</text>
+  </g>
+</svg>
